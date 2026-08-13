@@ -1,0 +1,1 @@
+#need to generate a graph for energy consumption and conservation. 
